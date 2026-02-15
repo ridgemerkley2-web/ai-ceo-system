@@ -1,0 +1,37 @@
+{
+  "name": "ai-ceo-system",
+  "version": "1.0.0",
+  "description": "Full-stack AI CEO system for intelligent business decision-making",
+  "main": "server/index.ts",
+  "scripts": {
+    "dev": "ts-node server/index.ts",
+    "build": "tsc",
+    "start": "node dist/server/index.js",
+    "install-all": "npm install && cd client && npm install && cd .."
+  },
+  "keywords": [
+    "ai",
+    "ceo",
+    "business",
+    "decision-making",
+    "claude",
+    "anthropic"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "pg": "^8.10.0",
+    "redis": "^4.6.10"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.8.10",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.2.2"
+  }
+}
